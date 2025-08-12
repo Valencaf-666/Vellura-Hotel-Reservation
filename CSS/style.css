@@ -1,0 +1,546 @@
+.animasigambar{
+    animation: fadeIn 2s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    padding: 0%;
+    margin: 0%;
+}
+
+/* Halaman Login */
+
+.formlogin{
+    width: 25%;
+    height: 40%;
+    border-radius: 7px;
+    box-shadow: 0px 0px 3px #000000;
+    display: flex;
+    justify-content: center; 
+    align-items: center;   
+    padding: 30px;
+    position: absolute;
+    left: 30px;
+    top: 30px;
+}
+.inputlogin{
+    width: 260px;
+    padding: 13px 37px;
+    margin: 9px 0;
+    border: none;
+    border-bottom: 2px solid #00000082;
+}
+.Login{
+    width: 100%;
+    height: 40px;
+    margin: 16px 0;
+    border-radius: 15px;
+    font-size: 16px;
+    background-color: black;
+    color:white;
+    font-weight: bold;
+}
+.wrappdaftar{
+    font-size: 15px;
+    font-weight: bold;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 7px 0;
+}
+.buttondaftar{
+    color: #c0b300;
+    font-size: 15px;
+    left: 10px;
+}
+.usernamelogo{
+    position: absolute;
+    width: 33px;
+    top: 60px;
+    left: 32px;
+}
+.passlogo{
+    position: absolute;
+    width: 44px;
+    top: 128px;
+    left: 27px;
+}
+.fotologin{
+    position: absolute;
+    width: 410px;
+    height: 268px;
+    border-radius: 7px;
+    left: 25px;
+    bottom: 30px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+}
+.fotologin2{
+    position: absolute;
+    width: 890px;
+    height: 620px;
+    border-radius: 7px;
+    right: 25px;
+    top: 30px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+}
+.textlogin{
+    font-size: 20px;
+    position: absolute;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    left: 179px;
+    top: 45px;
+}
+
+/* --------------------------------------------------------------------*/
+
+/* Halaman Pendaftaran */
+
+.formdaftar{
+    width: 25%;
+    height: 49%;
+    border-radius: 7px;
+    box-shadow: 0px 0px 3px #000000;
+    display: flex;
+    justify-content: center; 
+    align-items: center;   
+    padding: 30px;
+    position: absolute;
+    left: 30px;
+    top: 30px;
+}
+.inputdaftar{
+    width: 260px;
+    padding: 13px 37px;
+    margin: 9px 0;
+    border: none;
+    border-bottom: 2px solid #00000082;
+}
+.wrapplogin{
+    font-size: 15px;
+    font-weight: bold;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 7px 0;
+}
+.Daftar{
+    width: 100%;
+    height: 40px;
+    margin: 16px 0;
+    border-radius: 15px;
+    font-size: 16px;
+    background-color: black;
+    color:white;
+    font-weight: bold;
+}
+.buttonlogin{
+    color: #c0b300;
+}
+.usernamelogo2{
+    position: absolute;
+    width: 33px;
+    top: 59px;
+    left: 32px;
+}
+.emaillogo{
+    position: absolute;
+    width: 27px;
+    top: 129px;
+    left: 35px;
+}
+.passlogo2{
+    position: absolute;
+    width: 44px;
+    top: 192px;
+    left: 27px;
+}
+.textdaftar{
+    font-size: 20px;
+    position: absolute;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    left: 150px;
+    top: 45px;
+}
+.fotodaftar1{
+    position: absolute;
+    width: 890px;
+    height: 620px;
+    border-radius: 7px;
+    right: 25px;
+    top: 30px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+}
+.fotodaftar2{
+    position: absolute;
+    width: 410px;
+    height: 207px;
+    border-radius: 7px;
+    left: 25px;
+    bottom: 30px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* --------------------------------------------------------------------*/
+
+/* Halaman Utama */
+
+nav{
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+    height: 60px;
+}
+nav a{
+    position: relative; 
+    display: inline-block; 
+    padding: 3px 15px; 
+    color: black; 
+    text-decoration: none; 
+}
+.textcolor{
+    color: #000000;
+}
+a{
+    text-decoration: none;
+    font-size: 23px;
+    top: 18px;
+    left: 430px;
+}
+    nav a:hover::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 40px;
+    height: 4px;
+    width: 100%;
+    background-color: #987e53;
+} 
+.logo{
+    position: absolute;
+    width: 190px;
+    left: -15px;
+    top: 1px;
+}
+.wrapplogindaftar{
+    position:absolute;
+    top: 20px;
+    right:30px;
+}
+.utamalogin{
+    color: rgb(0, 0, 0);
+    font-size: 15px;
+    border-radius: 8px;
+    padding: 6px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    left: 470px;
+    box-shadow: 1px 1px 1px #000000;
+}
+    .utamalogin:hover{
+        background-color: #c0bebe;
+        color: #ffffff;
+}
+.utamadaftar{
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    border-radius: 8px;
+    padding: 7px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    left: 485px;
+}
+    .utamadaftar:hover{
+        background-color: #c0bebe;
+        color: #ffffff;
+}
+.utamafoto1{
+    position: absolute;
+    width: 766px;
+    height: 585px;
+    border-radius: 7px;
+    right: 18px;
+    top: 80px;
+}
+.utamafoto2{
+    position: absolute;
+    width: 220px;
+    height: 140px;
+    border-radius: 7px;
+    left: 18px;
+    bottom: 14px;
+}
+.utamafoto3{
+    position: absolute;
+    width: 310px;
+    height: 140px;
+    border-radius: 7px;
+    left: 248px;
+    bottom: 14px;
+}
+.card{
+    background-color: rgb(22, 22, 22);
+    width: 539px;
+    height: 435px;
+    left: 18px;
+    top:80px;
+    position: absolute;
+    border-radius: 7px;
+}
+.slogan1{
+    font-size: 69px;
+    left: 15px;
+    top: 59px;
+    position: absolute;
+    color: #ffffff;
+}
+.bar{
+    background-color: #ffffff;
+    width: 400px;
+    height: 2px;
+    position: absolute;
+    left:18px;
+    top:310px;
+}
+.slogan2{
+    font-size: 23px;
+    left: 18px;
+    bottom: 70px;
+    position: absolute;
+    color: #ffffff;
+}
+.backgroundrekomendasi{
+    background-color:  rgb(22, 22, 22);
+    position: absolute;
+    width: 100%;
+    height:440px;
+    top: 755px;
+}
+.textrekomendasi{
+    position: relative;
+    font-size: 30px;
+    top:720px;
+    left: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    color: #ffffff;
+}
+.wrapprekomendasi1{
+    position: relative;
+    background-color: rgb(255, 255, 255);
+    width: 410px;
+    height: 275px;
+    top:750px;
+    left:20px;
+    border-radius: 7px;
+}
+.rekomendasi1{
+    width: 220px;
+    height: auto;
+}
+.wrapprekomendasi2{
+    position: relative;
+    background-color: rgb(255, 255, 255);
+    width: 410px;
+    height: 275px;
+    top:475px;
+    left:470px;
+    border-radius: 7px;
+}
+.rekomendasi2{
+    width: 220px;
+    height: auto;
+    transform: scaleX(-1);
+}
+.wrapprekomendasi3{
+    position: relative;
+    background-color: rgb(255, 255, 255);
+    width: 410px;
+    height: 275px;
+    top:200px;
+    left:918px;
+    border-radius: 7px;
+}
+.rekomendasi3{
+    width: 220px;
+    height: auto;
+    transform: scaleX(-1);
+}
+.harga{
+    font-size: 20px;
+    position: absolute;
+    left:235px;
+    bottom:30px;
+}
+.textroom{
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+    position: absolute;
+    bottom: 230px;
+    left:235px;
+}
+.barrekomendasi{
+    background-color: gray;
+    width: 160px;
+    height: 1px;
+    position: absolute;
+    bottom: 70px;
+    right: 15px
+}
+.elemenrekomendasi{
+    position: absolute;
+    width: 110px;
+    height: auto;
+    left: 190px;
+    top:50px
+}
+.fasilitas{
+    font-size: 12px;
+    position: absolute;
+    left:262px;
+    top:59px;
+}
+.kapasitas{
+    font-size: 13px;
+    position: absolute;
+    left:262px;
+    top:82px;
+}
+.lokasi{
+    font-size: 13px;
+    position: absolute;
+    left:262px;
+    top:105px;
+}
+.rating{
+    font-size: 15px;
+    position: absolute;
+    left:262px;
+    top:130px;
+}
+.malam{
+    font-size: 13px;
+    position: absolute;
+    right: 14px;
+    bottom:32px;
+}
+.judultentangkami{
+    font-size: 50px;
+    position: absolute;
+    left: 20px;
+    top:1280px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+.bartentangkami{
+    background-color: gray;
+    width: 3px;
+    height: 440px;
+    position: absolute;
+    top:1370px;
+    left:30px;
+}
+.tentangkami{
+    font-size: 23px;
+    position: absolute;
+    left: 50px;
+    top:1380px;
+}
+.tentangkami2{
+    font-size: 23px;
+    position: absolute;
+    left: 50px;
+    top:1550px;
+}
+.hotelicon{
+    position:absolute;
+    width:680px;
+    height:680px;
+    top: 1247px;
+    right: 10px;
+}
+.backgroundkontak{
+    background-color:  rgb(22, 22, 22);
+    position: absolute;
+    width: 100%;
+    height:680px;
+    top: 1900px;
+}
+.judulkontak{
+    font-size: 75px;
+    right: 170px;
+    top: 2000px;
+    position: absolute;
+    color: #ffffff;
+}
+.slogankontak{
+    font-size: 15px;
+    right: 250px;
+    top: 2130px;
+    position: absolute;
+    color: #ffffff;
+}
+.barkontak{
+    background-color: rgb(255, 255, 255);
+    width: 450px;
+    height: 1px;
+    position: absolute;
+    top: 2240px;
+    right: 163px
+}
+.judulsosialmedia{
+    font-size: 15px;
+    right: 503px;
+    top: 2260px;
+    position: absolute;
+    color: #ffffff;
+}
+.sosialmedia{
+    font-size: 16px;
+    right: 550px;
+    top: 2290px;
+    position: absolute;
+    color: #ffffff;
+}
+.emaildantelp{
+    font-size: 15px;
+    right: 160px;
+    top: 2260px;
+    position: absolute;
+    color: #ffffff;
+}
+.fotokontak{
+    position:absolute;
+    width:450px;
+    height: 590px;
+    top: 1950px;
+    left: 140px;
+    border-radius: 7px;
+}
+
+/* --------------------------------------------------------------------*/
+
+/* Halaman Beranda */
+
+.wrapplogout{
+    position:absolute;
+    top: 20px;
+    right:30px;
+}
+.berandalogout{
+    color: rgb(255, 255, 255);
+    font-size: 15px;
+    border-radius: 8px;
+    padding: 7px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    left: 485px;
+}
+
+
